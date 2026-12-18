@@ -33,7 +33,7 @@ See [the educational anchor bridge](../learning/ANCHOR_BRIDGE.md) for section-le
 
 ## Fixed-sector phase comparison
 
-See the [sister bridge](../science/fixed-sector-phase-bridge.md) and [the technical comparison](../science/related-work.md#fixed-sector-phase-geometry). These sources concern correlation matrices, Schur channels or elementary symmetric polynomials; the exact product-phase signed norm in the five-site two-excitation sector is proved in the [sister repository](https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/55cdbfe7cc1a47cb91be679bb275e295f488849c/science/05-local-phase-optimum.md).
+See the [sister bridge](../science/fixed-sector-phase-bridge.md) and [the technical comparison](../science/related-work.md#fixed-sector-phase-geometry). These sources concern correlation matrices, Schur channels or elementary symmetric polynomials; the exact product-phase signed norm in the five-site two-excitation sector is proved in the [sister repository](https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/7d953c6c80ec21abc8b4fca25be868e116655260/science/05-local-phase-optimum.md).
 
 - **Harris et al. (2018)** — “Schur multipliers and mixed unitary maps,” *Journal of Mathematical Physics* **59**, 112201. [arXiv:1807.06491v2](https://arxiv.org/abs/1807.06491v2). BibTeX: `harris2018`.
 - **Girard et al. (2020 preprint)** — “On the mixed-unitary rank of quantum channels,” [arXiv:2003.14405](https://arxiv.org/abs/2003.14405), Section 5, Proposition 12. BibTeX: `girard2020`.

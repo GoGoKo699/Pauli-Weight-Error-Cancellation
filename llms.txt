@@ -14,7 +14,7 @@ The authoritative mathematical account uses m for register size, k for maximum o
 - [Dimension-independent bound and sharp limit](science/sharp-limit.md): Chebyshev interpolation and the fixed-degree asymptotic limit.
 - [Edge cases, examples and scope](science/exact-examples.md): full inverse, degree-two formulas, exact numerical examples and limitations.
 - [Unequal rates and spacetime paths](science/heterogeneous-paths.md): thinning construction and bounds; precise path-degree promise and examples across multiple noise occurrences.
-- [Fixed-sector phase bridge](science/fixed-sector-phase-bridge.md): the moment-duality method transfers to fixed-excitation local dephasing under a different physical contract. Exact proof at the [sister source](https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/55cdbfe7cc1a47cb91be679bb275e295f488849c/science/05-local-phase-optimum.md).
+- [Fixed-sector phase bridge](science/fixed-sector-phase-bridge.md): the moment-duality method transfers to fixed-excitation local dephasing under a different physical contract. Exact proof at the [sister source](https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/7d953c6c80ec21abc8b4fca25be868e116655260/science/05-local-phase-optimum.md).
 - [Related work](science/related-work.md): basis for signed PEC; difference from target-specific inversion, ZNE, noise learning and full-channel optimality.
 - [References and bibliography](references/README.md): primary source routes and BibTeX.
 - [Learning route](learning/README.md): foundation-first study map.
