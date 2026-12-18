@@ -32,7 +32,7 @@ Let $C_{m,k}$ denote a monic minimax polynomial of degree $k$ on the grid $`\{0,
 For $k\ge 1$, it admits $k+1$ alternating extremal grid nodes
 
 ```math
-0\le d_0<d_1<\cdots<d_k\le m,
+0\le d_0\lt d_1\lt\cdots\lt d_k\le m,
 \qquad C_{m,k}(d_i)=(-1)^i.
 ```
 
@@ -97,6 +97,6 @@ This achieves the dual lower bound. Together with the CPTP-to-Pauli reduction, i
 2. Select $k+1$ alternating extremal nodes, calculate their signed Lagrange masses, and set $\Gamma=\sum_i|q_{d_i}|$.
 3. Draw node $d_i$ with probability $|q_{d_i}|/\Gamma$.
 4. Choose a uniformly random subset of $d_i$ of the $m$ qubits and independently choose one of $X,Y,Z$ with equal probability for each selected qubit.
-5. Apply these Pauli gates in parallel, hand off the state, and attach the scalar $\Gamma\,\mathrm{sgn}(q_{d_i})$ to the trial.
+5. Apply these Pauli gates in parallel, hand off the state, and attach the scalar $`\Gamma\,\mathrm{sgn}(q_{d_i})`$ to the trial.
 
 The correction uses no coherent ancillas, at most $m$ single-qubit Pauli gates in one parallel layer and a classical sample of a subset and its Pauli labels. The finite minimax linear program has $O(k)$ polynomial coefficients and $O(m)$ grid inequalities; computing the weights is a finite classical preprocessing task. The sampler needs $O(m)$ elementary random choices/work to construct a mask after the node draw, apart from the precision needed for its probabilities. This guarantee presumes ideal Pauli controls and the supplied value of $\alpha$; finite-precision probabilities or calibration error may introduce bias and are not included in the exact theorem. A model of noisy corrections or drift would require additional analysis.

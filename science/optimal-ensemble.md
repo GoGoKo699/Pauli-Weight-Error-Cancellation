@@ -42,7 +42,7 @@ Here $c_a$ are real numbers. The condition on $I$ implies $\sum_a c_a=1$; $\math
 
 This cost allows arbitrary CPTP correction branches, including entangling branches. The construction below attains it using only correlated choices of single-qubit Pauli gates.
 
-For any promised downstream measurement with outcomes $Y\in[-1,1]$, let $\Gamma=\sum_a|c_a|$. Sample branch $a$ with probability $|c_a|/\Gamma$ and report $Z=\Gamma\,\mathrm{sgn}(c_a)Y$. Exactness implies $\mathbb E[Z]=\mathrm{Tr}(\rho O)$, where $O$ is the effective downstream observable. Since $|Z|\le\Gamma$, averaging $N$ independent trials suffices for additive error $\varepsilon$ and failure probability at most $\delta$ when
+For any promised downstream measurement with outcomes $Y\in[-1,1]$, let $\Gamma=\sum_a|c_a|$. Sample branch $a$ with probability $|c_a|/\Gamma$ and report $`Z=\Gamma\,\mathrm{sgn}(c_a)Y`$. Exactness implies $\mathbb E[Z]=\mathrm{Tr}(\rho O)$, where $O$ is the effective downstream observable. Since $|Z|\le\Gamma$, averaging $N$ independent trials suffices for additive error $\varepsilon$ and failure probability at most $\delta$ when
 
 ```math
 N\ge \frac{2\Gamma^2}{\varepsilon^2}
