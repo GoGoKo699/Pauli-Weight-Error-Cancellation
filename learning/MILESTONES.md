@@ -53,7 +53,7 @@ The first 12 milestones build the physical setting and optimization framework: w
 - **Understanding target:** Explain identity or sign-flipped action according to commutation or anticommutation; understand the sign character of conjugation.
 - **Dependencies and story role:** M03, M06; prepares covariance reduction.
 - **Conceptual connection:** Pauli conjugations affect observable signs without modifying support.
-- **Sources:** W4 Section 4.1.2; [optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** W4 Section 4.1.2; [optimal-ensemble proof](../science/optimal-ensemble.md#2-reduce-the-optimization-to-pauli-mask-weights).
 
 ### M08. Physical mixtures are not signed inverses
 - **Central question:** What changes when channels are combined using ordinary probabilities?
@@ -81,7 +81,7 @@ The first 12 milestones build the physical setting and optimization framework: w
 - **Understanding target:** Distinguish a feasible construction from a lower-bound certificate; interpret primal/dual feasibility and matching bounds.
 - **Dependencies and story role:** M08–M10; establishes the proof method.
 - **Conceptual connection:** A dual witness certifies unavoidable correction cost.
-- **Sources:** W1 Sections 1.2.1, 1.2.3; [optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** W1 Sections 1.2.1, 1.2.3; [optimal-ensemble proof](../science/finite-optimum.md#3-exact-finite-size-solution-by-alternation).
 
 ### M12. Synthesize the physical problem and assumptions
 - **Central question:** Precisely what optimization remains after the physical setting is specified?
@@ -97,105 +97,105 @@ The first 12 milestones build the physical setting and optimization framework: w
 - **Understanding target:** Explain averaging under Pauli conjugation and why each twirled CPTP branch is a Pauli mixture with genuine probabilities.
 - **Dependencies and story role:** M06–M08, M12; first exact reduction of the full channel optimization.
 - **Conceptual connection:** Channel covariance and complete positivity retain feasible physical branches.
-- **Sources:** W4 Section 4.1.2, Theorem 4.14 and Corollary 4.15; [optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** W4 Section 4.1.2, Theorem 4.14 and Corollary 4.15; [optimal-ensemble proof](../science/optimal-ensemble.md#2-reduce-the-optimization-to-pauli-mask-weights).
 
 ### M14. Average axes and permute sites
 - **Central question:** Why can equivalent Pauli axes and qubits be identified here?
 - **Understanding target:** Explain local Clifford and permutation averaging and why it preserves the full constraint family without increasing signed norm.
 - **Dependencies and story role:** M05, M12–M13; completes the symmetry reduction.
 - **Conceptual connection:** The reduction needs the homogeneous symmetry, whose loss is examined in M28.
-- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md#2-reduce-the-optimization-to-pauli-mask-weights).
 
 ### M15. Binary correction mask
 - **Central question:** What choices determine the symmetrized correction?
 - **Understanding target:** Derive the two average eigenvalues, $1$ and $-1/3$, for identity or a uniformly random nonidentity local Pauli.
 - **Dependencies and story role:** M07, M14; turns a reduced channel into local operations.
 - **Conceptual connection:** Mask values parameterize feasible physical operations even when class coefficients are signed.
-- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md#2-reduce-the-optimization-to-pauli-mask-weights).
 
 ### M16. Correction weight as the remaining variable
 - **Central question:** Why does the number of corrected sites describe a symmetrized branch?
 - **Understanding target:** Explain uniform fixed-cardinality subset sampling, local axis sampling, and the reduction to signed weights on the integer grid.
 - **Dependencies and story role:** M14–M15; reduces exponentially many masks to a one-dimensional grid.
 - **Conceptual connection:** The full observable promise survives this compression of optimization variables.
-- **Sources:** W1 Section 1.2.2; [optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** W1 Section 1.2.2; [optimal-ensemble proof](../science/optimal-ensemble.md#2-reduce-the-optimization-to-pauli-mask-weights).
 
 ### M17. Krawtchouk moments of a weight class
 - **Central question:** How does a fixed-weight correction act on a given-size active set?
 - **Understanding target:** Relate overlap count and signed parity to the normalized Krawtchouk polynomial.
 - **Dependencies and story role:** M03, M15–M16; derives polynomial constraints from random masks.
 - **Conceptual connection:** Polynomial degree tracks how many sites of an observable are active.
-- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md#2-reduce-the-optimization-to-pauli-mask-weights).
 
 ### M18. Transform the required moments
 - **Central question:** How do the physical mask eigenvalues yield a simpler target?
 - **Understanding target:** Understand the affine transformation from local eigenvalues to binary signs and why each subset moment of degree j must match the j-th power of the transformed inverse attenuation parameter.
 - **Dependencies and story role:** M05, M15, M17; identifies the extrapolation target outside the physical interval.
 - **Conceptual connection:** The transformed constraints are equivalent to the full restoration conditions.
-- **Sources:** [Anchor bridge](ANCHOR_BRIDGE.md); [optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Anchor bridge](ANCHOR_BRIDGE.md); [optimal-ensemble proof](../science/optimal-ensemble.md#2-reduce-the-optimization-to-pauli-mask-weights).
 
 ### M19. The signed binomial functional
 - **Central question:** How can all constraints become one functional on polynomials?
 - **Understanding target:** Interpret the signed binomial weights and falling-factorial moments representing required expectations for every polynomial through degree k.
 - **Dependencies and story role:** M17–M18; defines the finite target functional.
 - **Conceptual connection:** A negative binomial parameter defines a signed algebraic functional, not a physical probability law.
-- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Optimal-ensemble proof](../science/finite-optimum.md#3-exact-finite-size-solution-by-alternation).
 
 ### M20. A polynomial lower bound on signed norm
 - **Central question:** Which polynomial can certify unavoidable correction cost?
 - **Understanding target:** Explain why a polynomial through degree k that is bounded by one in absolute value on the correction-weight grid gives a lower bound via the target functional.
 - **Dependencies and story role:** M11, M19; introduces the dual in the reduced space.
 - **Conceptual connection:** The earlier reduction extends the bound to the original physical optimization.
-- **Sources:** W1 Section 1.2.3; [optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** W1 Section 1.2.3; [optimal-ensemble proof](../science/finite-optimum.md#3-exact-finite-size-solution-by-alternation).
 
 ### M21. Discrete minimax polynomials and alternating extrema
 - **Central question:** Where should one look for a sharp bounded polynomial witness?
 - **Understanding target:** Describe the monic minimax problem, sup-norm scaling and k+1 alternately signed extremal grid nodes.
 - **Dependencies and story role:** M19–M20; identifies a witness and support.
 - **Conceptual connection:** Alternation supplies the contact points for constructing a matching ensemble.
-- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Optimal-ensemble proof](../science/finite-optimum.md#3-exact-finite-size-solution-by-alternation).
 
 ### M22. Cardinal interpolation creates class coefficients
 - **Central question:** How do alternating nodes determine a feasible correction?
 - **Understanding target:** Explain cardinal interpolation at those nodes and why applying the target functional gives coefficients reproducing every degree-through-k constraint.
 - **Dependencies and story role:** M19, M21; constructs the primal solution.
 - **Conceptual connection:** Only k+1 nodes are needed to match the whole polynomial moment family.
-- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Optimal-ensemble proof](../science/finite-optimum.md#3-exact-finite-size-solution-by-alternation).
 
 ### M23. The sign alignment lemma
 - **Central question:** Why do interpolation coefficients match the witness's signs?
 - **Understanding target:** Follow the integer-root/falling-factorial sign argument, account for the negative binomial parameter, and connect the denominator sign to node orientation.
 - **Dependencies and story role:** M19, M21–M22; supplies the decisive sign proof.
 - **Conceptual connection:** Feasibility alone is not optimality; sign alignment is the additional equality condition.
-- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Optimal-ensemble proof](../science/finite-optimum.md#3-exact-finite-size-solution-by-alternation).
 
 ### M24. Match construction and lower bound
 - **Central question:** Why does the common correction attain the optimum?
 - **Understanding target:** Explain why the sum of absolute coefficients equals the target functional on the extremal polynomial, ruling out any smaller norm.
 - **Dependencies and story role:** M13–M14, M20–M23; combines the physical reduction and polynomial proof.
 - **Conceptual connection:** The main finite theorem is an exact resource statement for the original channel model.
-- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Optimal-ensemble proof](../science/finite-optimum.md#3-exact-finite-size-solution-by-alternation).
 
 ### M25. Realize the optimal ensemble on shots
 - **Central question:** What do the hardware and classical controller do?
 - **Understanding target:** Describe selecting a correction weight, uniform subset and axes, local control application, promised readout, and signed outcome rescaling; distinguish local controls from additional coherent workspace.
 - **Dependencies and story role:** M09–M10, M15–M16, M22–M24; turns the theorem into a protocol.
 - **Conceptual connection:** The same correction and scalar serve a bounded readout with different-weight components, while device and calibration costs remain separate.
-- **Sources:** [Model](../science/model.md); [optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Model](../science/model.md); [optimal-ensemble proof](../science/finite-optimum.md#constructing-a-trial).
 
 ### M26. Small weights and unrestricted inversion
 - **Central question:** What does the theorem give in interpretable finite cases?
 - **Understanding target:** Interpret the weight-one and weight-two formulas (including the parity distinction), no noise, and the full inverse at k=m.
 - **Dependencies and story role:** M21–M25; checks finite cases and endpoints.
 - **Conceptual connection:** Relaxing the observable restriction to the full space recovers unrestricted inversion.
-- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md); [reproduction notes](../verification/README.md).
+- **Sources:** [Optimal-ensemble proof](../science/exact-examples.md#5-edge-cases-and-exact-examples); [reproduction notes](../verification/README.md).
 
 ### M27. Continuous Chebyshev bound and fixed-weight limit
 - **Central question:** What happens as the register grows while maximum promised weight stays fixed?
 - **Understanding target:** Explain the continuous Chebyshev interpolation upper bound and matching limiting lower evaluation; distinguish fixed weight and fixed noise from a growing-weight limit.
 - **Dependencies and story role:** M18–M24, M26; puts finite optimality into asymptotic context.
 - **Conceptual connection:** Register size and observable support play distinct roles in cost without establishing a uniform formula in all regimes.
-- **Sources:** [Optimal-ensemble proof](../science/optimal-ensemble.md).
+- **Sources:** [Optimal-ensemble proof](../science/sharp-limit.md#4-dimension-independent-bound-and-sharp-limit).
 
 ### M28. Heterogeneous survival parameters
 - **Central question:** What survives when local depolarizing factors differ?

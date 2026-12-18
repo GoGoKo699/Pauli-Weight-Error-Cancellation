@@ -9,7 +9,10 @@ The authoritative mathematical account uses m for register size, k for maximum o
 - [Overview](README.md): central question, finite optimum, Chebyshev bound and limit, sampler, worked example, limitations.
 - [Science map](science/README.md): recommended narrative and proof reading sequence.
 - [Model and operational meaning](science/model.md): noise cut and readout promise; signed channel and postprocessing; mixed-weight partial-SWAP example; variance and cost interpretation.
-- [Optimal common ensemble](science/optimal-ensemble.md): arbitrary-CPTP twirling reduction; Krawtchouk weight moments; signed binomial functional; finite minimax polynomial; dual bound and exact attaining interpolation; explicit construction; full inverse and degree-two examples.
+- [Optimal common ensemble: model and symmetry reduction](science/optimal-ensemble.md): arbitrary-CPTP twirling and Krawtchouk weight moments.
+- [Exact finite optimum](science/finite-optimum.md): signed binomial functional; finite minimax polynomial; dual bound and exact attaining interpolation; explicit construction.
+- [Dimension-independent bound and sharp limit](science/sharp-limit.md): Chebyshev interpolation and the fixed-degree asymptotic limit.
+- [Edge cases, examples and scope](science/exact-examples.md): full inverse, degree-two formulas, exact numerical examples and limitations.
 - [Unequal rates and spacetime paths](science/heterogeneous-paths.md): thinning construction and bounds; precise path-degree promise and examples across multiple noise occurrences.
 - [Related work](science/related-work.md): basis for signed PEC; difference from target-specific inversion, ZNE, noise learning and full-channel optimality.
 - [References and bibliography](references/README.md): primary source routes and BibTeX.
@@ -27,4 +30,4 @@ The authoritative mathematical account uses m for register size, k for maximum o
 - The heterogeneous and circuit-path extensions are separately scoped; they do not establish general heterogeneous or multi-time optimality.
 - The relevant Pauli weight or path degree is evaluated at the noise cut(s), not simply at the final readout. No experimental performance or quantum speedup is claimed.
 
-For theorem queries, use the exact statements and proof in science/optimal-ensemble.md. For experimental or operational interpretation, start with science/model.md. For background and a progressive learning sequence, use learning/README.md. For reproducing finite checks, follow verification/README.md.
+For theorem queries, start with science/optimal-ensemble.md and the exact statements and proof in science/finite-optimum.md; use science/sharp-limit.md and science/exact-examples.md for asymptotics and examples. For experimental or operational interpretation, start with science/model.md. For background and a progressive learning sequence, use learning/README.md. For reproducing finite checks, follow verification/README.md.
