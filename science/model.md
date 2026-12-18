@@ -45,7 +45,7 @@ Here and throughout, the optimization applies to this specific channel-interface
 
 ## Why a common correction, rather than rescaling each Pauli?
 
-For a specified weight-$j$ Pauli string $P$, the raw noisy result can simply be multiplied by $\alpha^{-j}$. If the task permits measuring and weighting each term of a known expansion separately, this may be much cheaper than a universal signed correction. Nothing here rules out that strategy.
+For a specified Pauli string $P$ of weight $j$, the raw noisy result can simply be multiplied by $\alpha^{-j}$. If the task permits measuring and weighting each term of a known expansion separately, this may be much cheaper than a universal signed correction. Nothing here rules out that strategy.
 
 Instead, the correction is a reusable randomized module between a known noise layer and a later client readout. A single scalar weight, fixed by the sampled branch, accompanies the outcome. The module cannot ask the client to split a mixed-weight observable into different quantum measurements, or choose different weights for different Pauli components. It must expose the same virtual corrected expectation functional for the entire promised span.
 

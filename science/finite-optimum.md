@@ -25,9 +25,9 @@ L_{m,r}\big((w)_{\underline j}\big)
 L_{m,r}(H_j)=r^j.
 ```
 
-The first identity follows from the binomial theorem after pulling out $j$ factors; the second follows from the falling-factorial expression for $H_j$. Because $H_0,\ldots,H_k$ form a basis for degree-at-most-$k$ polynomials, a feasible signed mass vector $q$ represents $L_{m,r}$ on this entire polynomial space.
+The first identity follows from the binomial theorem after pulling out $j$ factors; the second follows from the falling-factorial expression for $H_j$. Because $H_0,\ldots,H_k$ form a basis for polynomials of degree at most $k$, a feasible signed mass vector $q$ represents $L_{m,r}$ on this entire polynomial space.
 
-Let $C_{m,k}$ denote a degree-$k$ monic minimax polynomial on the grid $\{0,1,\ldots,m\}$ after scaling to have grid supremum norm one and choosing its sign so that its first alternating extremum is positive. Equivalently, choose a real degree-$k$ polynomial with maximum absolute value at most one on that grid that maximizes the magnitude of its leading coefficient, with the stated orientation. This is a discrete **minimax** polynomial, not the discrete orthogonal polynomial sometimes also called a Chebyshev polynomial.
+Let $C_{m,k}$ denote a monic minimax polynomial of degree $k$ on the grid $\{0,1,\ldots,m\}$ after scaling to have grid supremum norm one and choosing its sign so that its first alternating extremum is positive. Equivalently, choose a real polynomial of degree $k$ with maximum absolute value at most one on that grid that maximizes the magnitude of its leading coefficient, with the stated orientation. This is a discrete **minimax** polynomial, not the discrete orthogonal polynomial sometimes also called a Chebyshev polynomial.
 
 For $k\ge 1$, it admits $k+1$ alternating extremal grid nodes
 
@@ -77,9 +77,9 @@ w(w)_{\underline j}=(w)_{\underline{j+1}}
                      +j(w)_{\underline j},
 ```
 
-the new coefficient of order $j$ is the previous order-$j-1$ coefficient plus $(j-b)$ times the previous order-$j$ coefficient. The two contributions have the same required new weak sign for $j\le d$; the leading coefficient remains one. Induction establishes the alternating coefficient property.
+the new coefficient of order $j$ is the previous coefficient of order $j-1$ plus $(j-b)$ times the previous coefficient of order $j$. The two contributions have the same required new weak sign for $j\le d$; the leading coefficient remains one. Induction establishes the alternating coefficient property.
 
-Since $p\lt 0$, each term $u_j(m)_{\underline j}p^j$ has weak sign $(-1)^k$ and the leading term is nonzero. Thus $L_{m,r}(F_i)$ has strict sign $(-1)^k$. The denominator $\prod_{h\ne i}(d_i-d_h)$ has sign $(-1)^{k-i}$. Dividing proves the stated strict sign $(-1)^i$.
+Since $`p\lt 0`$, each term $`u_j(m)_{\underline j}p^j`$ has weak sign $`(-1)^k`$ and the leading term is nonzero. Thus $`L_{m,r}(F_i)`$ has strict sign $`(-1)^k`$. The denominator $`\prod_{h\ne i}(d_i-d_h)`$ has sign $`(-1)^{k-i}`$. Dividing proves the stated strict sign $`(-1)^i`$.
 
 **Proof: attainment.** The interpolation nodes are alternating extrema of $C_{m,k}$, so
 

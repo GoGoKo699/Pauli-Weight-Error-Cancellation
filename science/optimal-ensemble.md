@@ -98,7 +98,7 @@ H_j(w)=\frac{1}{\binom mj}
 \sum_{u=0}^j(-1)^u\binom wu\binom{m-w}{j-u}.
 ```
 
-A binomial coefficient is zero when its lower index is out of range. Equivalently, writing $(x)_{\underline\ell}=x(x-1)\cdots(x-\ell+1)$ for the falling factorial, including $(x)_{\underline 0}=1$,
+A binomial coefficient is zero when its lower index is out of range. Equivalently, writing $`(x)_{\underline\ell}=x(x-1)\cdots(x-\ell+1)`$ for the falling factorial, including $`(x)_{\underline 0}=1`$,
 
 ```math
 H_j(w)=\sum_{\ell=0}^j
