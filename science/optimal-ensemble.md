@@ -42,14 +42,14 @@ Here $c_a$ are real numbers. The condition on $I$ implies $\sum_a c_a=1$; $\math
 
 This cost allows arbitrary CPTP correction branches, including entangling branches. The construction below attains it using only correlated choices of single-qubit Pauli gates.
 
-For any promised downstream measurement with outcomes $Y\in[-1,1]$, let $\Gamma=\sum_a|c_a|$. Sample branch $a$ with probability $|c_a|/\Gamma$ and report $Z=\Gamma\,\mathrm{sgn}(c_a)Y$. Exactness implies $\mathbb E[Z]=\mathrm{Tr}(\rho O)$, where $O$ is the effective downstream observable. Since $|Z|\le\Gamma$, averaging $N$ independent trials suffices for additive error $\varepsilon$ and failure probability at most $\delta$ when
+For any promised downstream measurement with outcomes $Y\in[-1,1]$, let $\Gamma=\sum_a|c_a|$. Sample branch $a$ with probability $|c_a|/\Gamma$ and report $`Z=\Gamma\,\mathrm{sgn}(c_a)Y`$. Exactness implies $\mathbb E[Z]=\mathrm{Tr}(\rho O)$, where $O$ is the effective downstream observable. Since $|Z|\le\Gamma$, averaging $N$ independent trials suffices for additive error $\varepsilon$ and failure probability at most $\delta$ when
 
 ```math
 N\ge \frac{2\Gamma^2}{\varepsilon^2}
            \log\frac{2}{\delta}.
 ```
 
-For binary outcomes $Y\in\{-1,1\}$, this sampler has second moment $\Gamma^2$. For a fixed decomposition, sampling with probabilities $s_a>0$ and using weights $c_a/s_a$ instead gives second moment $\sum_a c_a^2/s_a\ge\Gamma^2$ by Cauchy--Schwarz. Our lower bound is therefore on the common signed-CPTP normalization, and on the corresponding scalar-weighted sampling cost. It is not a lower bound on all conceivable error-mitigation or observable-specific estimation schemes.
+For binary outcomes $`Y\in\{-1,1\}`$, this sampler has second moment $\Gamma^2$. For a fixed decomposition, sampling with probabilities $s_a>0$ and using weights $c_a/s_a$ instead gives second moment $\sum_a c_a^2/s_a\ge\Gamma^2$ by Cauchy--Schwarz. Our lower bound is therefore on the common signed-CPTP normalization, and on the corresponding scalar-weighted sampling cost. It is not a lower bound on all conceivable error-mitigation or observable-specific estimation schemes.
 
 ## 2. Reduce the optimization to Pauli-mask weights
 
@@ -72,7 +72,7 @@ In the nontrivial noisy case, $0\lt \alpha\lt 1$, both $t$ and $r$ exceed one. S
 
 Further average the signed Pauli distribution over qubit permutations and independent single-qubit Clifford conjugations. These transformations preserve weight and exactness, and averaging cannot increase total variation. The result is uniform among all Pauli masks of any given weight. Its signed mass on masks of weight $w$ is $q_w$ for $0\le w\le m$. Thus it has normalization $\sum_{w=0}^m|q_w|$, and no optimality is lost by working with these $m+1$ signed masses.
 
-For a randomly chosen mask in this class, define $b_i=1$ if its factor at site $i$ is $I$, and $b_i=-1$ otherwise. Conditional on the support, the nonidentity factors are independently uniform in $\{X,Y,Z\}$. The conditional average conjugation sign of a fixed nonidentity target Pauli at site $i$ is
+For a randomly chosen mask in this class, define $b_i=1$ if its factor at site $i$ is $I$, and $b_i=-1$ otherwise. Conditional on the support, the nonidentity factors are independently uniform in $`\{X,Y,Z\}`$. The conditional average conjugation sign of a fixed nonidentity target Pauli at site $i$ is
 
 ```math
 a_i=\frac{1+2b_i}{3}

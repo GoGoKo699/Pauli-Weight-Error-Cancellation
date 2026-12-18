@@ -81,7 +81,7 @@ G(\mathbf r;k)\geq
 G_{\rm hom}(h,\min(k,h);r_0).
 ```
 
-The thinning construction gives the complementary upper bound $G(\mathbf r;k)\leqG_{\rm hom}(m,k;R)$. For $k=1$ the two bounds meet at $G(\mathbf r;1)=R$. For larger $k$ they need not coincide. In particular, substituting the weakest local attenuation in an exact homogeneous formula provides an upper bound, **not an exact heterogeneous formula**.
+The thinning construction gives the complementary upper bound $G(\mathbf r;k)\leq G_{\rm hom}(m,k;R)$. For $k=1$ the two bounds meet at $G(\mathbf r;1)=R$. For larger $k$ they need not coincide. In particular, substituting the weakest local attenuation in an exact homogeneous formula provides an upper bound, **not an exact heterogeneous formula**.
 
 ## Applying a common correction history in a circuit
 
