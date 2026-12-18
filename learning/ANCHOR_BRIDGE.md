@@ -22,7 +22,7 @@ The anchor is a route into the work, not a compulsory reading of the entire book
 - A density operator becomes $\rho$, the arbitrary state of the $m$ affected qubits; it can be entangled.
 - A quantum channel becomes $D_\alpha$ (the known local noise) or $\Phi_j$ (a physical correction). Its adjoint moves its action onto a readout observable.
 - Watrous's completely depolarizing replacement $\Omega$ makes the qubit channel $D_\alpha=\alpha\mathrm{id}+(1-\alpha)\Omega$. Here $\alpha$ is the **surviving** traceless-Pauli factor, not an error probability.
-- The tensor-product Pauli basis consists of strings in $\{I,X,Y,Z\}^{\otimes m}$. Their Pauli weight counts nonidentity factors.
+- The tensor-product Pauli basis consists of strings in $`\{I,X,Y,Z\}^{\otimes m}`$. Their Pauli weight counts nonidentity factors.
 - The common correction is a signed linear combination $\sum_j c_j\Phi_j$, not necessarily a physical channel. Its norm is $\Gamma=\sum_j |c_j|$.
 - Independent local depolarization multiplies a Pauli observable of weight $j$ by $\alpha^j$. A feasible correction must supply the reciprocal factor for every weight through $k$.
 
@@ -40,13 +40,13 @@ Watrous's Section 4.1.2 provides the nearest mathematical starting point. Pauli 
 
 A uniformly random nonidentity Pauli at one site has average traceless-Pauli eigenvalue $-1/3$; doing nothing gives $1$. Denote these possibilities by $a_i$ and encode them as $b_i=(3a_i-1)/2$ with values $\pm1$. The restoration conditions become mixed mask moments through degree $k$, with target $r^j$ at degree $j$, where $r=(3/\alpha-1)/2$. Permutation symmetry allows the ensemble to be represented by correction weight $w$.
 
-The [optimal-ensemble proof](../science/optimal-ensemble.md) derives the normalized Krawtchouk constraints and signed binomial functional; those are project-specific steps, not anchor prerequisites.
+The [symmetry reduction](../science/optimal-ensemble.md#2-reduce-the-optimization-to-pauli-mask-weights) derives the normalized Krawtchouk constraints and the [finite proof](../science/finite-optimum.md) introduces the signed binomial functional; those are project-specific steps, not anchor prerequisites.
 
 ## Bridge 3: From finite constraints to an optimal certificate
 
 The textbook's primal/dual perspective clarifies why a bounded polynomial can certify a lower bound. A polynomial of degree at most $k$ is a linear combination of required moments. If its absolute value is at most one at every feasible weight, its evaluation against the target functional bounds the signed ensemble norm from below.
 
-The project supplies the discrete minimax polynomial argument, alternating extrema, cardinal interpolation and sign alignment that together give a feasible signed solution attaining that bound. Continuous Chebyshev polynomials furnish an upper bound and the fixed-weight large-register limit. See the [optimal-ensemble proof](../science/optimal-ensemble.md) and [reproduction notes](../verification/README.md).
+The project supplies the discrete minimax polynomial argument, alternating extrema, cardinal interpolation and sign alignment that together give a feasible signed solution attaining that bound. Continuous Chebyshev polynomials furnish an upper bound and the fixed-weight large-register limit. See the [finite optimum proof](../science/finite-optimum.md), [sharp-limit proof](../science/sharp-limit.md), and [reproduction notes](../verification/README.md).
 
 ## Bridge 4: Read the result in its actual resource model
 
