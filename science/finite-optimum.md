@@ -79,7 +79,7 @@ w(w)_{\underline j}=(w)_{\underline{j+1}}
 
 the new coefficient of order $j$ is the previous coefficient of order $j-1$ plus $(j-b)$ times the previous coefficient of order $j$. The two contributions have the same required new weak sign for $j\le d$; the leading coefficient remains one. Induction establishes the alternating coefficient property.
 
-Since $p\lt 0$, each term $u_j(m)_{\underline j}p^j$ has weak sign $(-1)^k$ and the leading term is nonzero. Thus $L_{m,r}(F_i)$ has strict sign $(-1)^k$. The denominator $\prod_{h\ne i}(d_i-d_h)$ has sign $(-1)^{k-i}$. Dividing proves the stated strict sign $(-1)^i$.
+Since $`p\lt 0`$, each term $`u_j(m)_{\underline j}p^j`$ has weak sign $`(-1)^k`$ and the leading term is nonzero. Thus $`L_{m,r}(F_i)`$ has strict sign $`(-1)^k`$. The denominator $`\prod_{h\ne i}(d_i-d_h)`$ has sign $`(-1)^{k-i}`$. Dividing proves the stated strict sign $`(-1)^i`$.
 
 **Proof: attainment.** The interpolation nodes are alternating extrema of $C_{m,k}$, so
 
