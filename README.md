@@ -67,9 +67,16 @@ Unequal retention parameters admit a shared correction by thinning the mask of a
 
 The exact homogeneous optimum assumes calibrated independent depolarization, ideal correction controls, no noiseless bypass, and a common scalar weighting independent of the downstream setting. It reconstructs statistics, not a noiseless physical state. No claim of optimality under arbitrary noisy controls, general correlated noise, unrestricted measurement-specific estimation, or all heterogeneous and multi-time correction strategies is made.
 
+## Sister result: continuous local-phase correction
+
+The [Particle-Number Error Cancellation sister project](https://github.com/GoGoKo699/Particle-Number-Error-Cancellation) uses the same signed-moment and matching-dual strategy on a different protected space: the full five-site, two-excitation sector under one homogeneous dephasing step. A permutation twirl gives two continuous phase moments, and an all-phase affine certificate yields an exact three-way separation for every inverse coherence attenuation $t\gt1$: arbitrary sector CPTP correction has strictly smaller minimum signed norm than local complex phases, which in turn strictly outperform real local masks. At $t=5/4$ the respective costs are 2.85625, 2.980086101769 and 2.99951171875. The local optimum uses only three phase-orbit classes and shared classical randomness.
+
+The [scientific bridge](science/fixed-sector-phase-bridge.md) explains how the finite-grid dual method transfers, while respecting the different noise model, sector constraint, and correction classes. The [full local-phase proof](https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/7d953c6c80ec21abc8b4fca25be868e116655260/science/05-local-phase-optimum.md) belongs to the sister repository. This result does not change the low-Pauli-weight depolarization theorem above.
+
 ## Reading routes
 
 - [Scientific account](science/README.md) — definitions, proof, exact examples, extensions, and relation to the literature.
+- [Fixed-sector phase bridge](science/fixed-sector-phase-bridge.md) — the continuous-moment certificate and the sister result under a different physical contract.
 - [Learning route](learning/README.md) — the educational anchor and 30-milestone understanding map.
 - [Finite verification](verification/README.md) — exact rational moment checks, independent Pauli-coefficient linear programs, and numerical circuit checks.
 - [References and bibliography](references/README.md) — primary literature and structured citations.

@@ -48,3 +48,7 @@ linear-program and density-matrix tests use floating-point tolerances and are
 finite illustrations, not certificates about all channels or all circuit
 instances. All correction branches are included with their signed weights;
 no negative coefficient is interpreted as a physical probability.
+
+## Sister verification route
+
+The independent tests above concern the low-Pauli-weight depolarizing model. The [fixed-sector phase bridge](../science/fixed-sector-phase-bridge.md) explains a different optimization; its [authoritative proof](https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/7d953c6c80ec21abc8b4fca25be868e116655260/science/05-local-phase-optimum.md) and [verification route](https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/tree/7d953c6c80ec21abc8b4fca25be868e116655260/verification) are maintained by Particle-Number Error Cancellation. They include exact rational and symbolic checks of the two-excitation phase construction and comparator costs. Numerical or symbolic finite checks alone do not prove boundedness on the continuous phase torus: the sister result's analytic stationary-case argument supplies the global dual certificate.

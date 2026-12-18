@@ -14,6 +14,7 @@ The authoritative mathematical account uses m for register size, k for maximum o
 - [Dimension-independent bound and sharp limit](science/sharp-limit.md): Chebyshev interpolation and the fixed-degree asymptotic limit.
 - [Edge cases, examples and scope](science/exact-examples.md): full inverse, degree-two formulas, exact numerical examples and limitations.
 - [Unequal rates and spacetime paths](science/heterogeneous-paths.md): thinning construction and bounds; precise path-degree promise and examples across multiple noise occurrences.
+- [Fixed-sector phase bridge](science/fixed-sector-phase-bridge.md): the moment-duality method transfers to fixed-excitation local dephasing under a different physical contract. Exact proof at the [sister source](https://github.com/GoGoKo699/Particle-Number-Error-Cancellation/blob/7d953c6c80ec21abc8b4fca25be868e116655260/science/05-local-phase-optimum.md).
 - [Related work](science/related-work.md): basis for signed PEC; difference from target-specific inversion, ZNE, noise learning and full-channel optimality.
 - [References and bibliography](references/README.md): primary source routes and BibTeX.
 - [Learning route](learning/README.md): foundation-first study map.
@@ -28,6 +29,7 @@ The authoritative mathematical account uses m for register size, k for maximum o
 - The theorem optimizes over arbitrary CPTP correction branches; the attained ensemble requires only classically correlated local Pauli masks. Its normalization is not an unrestricted query-complexity lower bound.
 - The sampler reconstructs a virtual expectation in the promised span, not a noiseless physical state, and direct rescaling of a known individual Pauli can be cheaper.
 - The heterogeneous and circuit-path extensions are separately scoped; they do not establish general heterogeneous or multi-time optimality.
+- The five-site two-excitation sister result compares arbitrary sector CPTP, local complex phase, and real sign-mask corrections; its all-phase dual gives strict three-way separation for every nonzero homogeneous dephasing strength. It does not change the Pauli-weight depolarization result.
 - The relevant Pauli weight or path degree is evaluated at the noise cut(s), not simply at the final readout. No experimental performance or quantum speedup is claimed.
 
 For theorem queries, start with science/optimal-ensemble.md and the exact statements and proof in science/finite-optimum.md; use science/sharp-limit.md and science/exact-examples.md for asymptotics and examples. For experimental or operational interpretation, start with science/model.md. For background and a progressive learning sequence, use learning/README.md. For reproducing finite checks, follow verification/README.md.
