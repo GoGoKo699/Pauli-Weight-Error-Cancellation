@@ -1,8 +1,8 @@
 # Project understanding map: 30 milestones
 
-The first 12 milestones build the physical setting and optimization framework: why a signed expectation-value inverse is not a physical inverse, and what common correction must accomplish. The next 18 follow the new argument from symmetry to exact finite optimality, then connect its asymptotic meaning and extension boundaries. This allocation gives the proof's mathematical structure room without reproducing the textbook's table of contents.
+The first 12 milestones build the physical setting and optimization framework: why a signed expectation-value inverse is not a physical inverse, and what common correction must accomplish. The next 18 follow the new argument from symmetry to exact finite optimality, then connect its asymptotic meaning and extension boundaries, with a final comparison against the fixed-sector continuous phase result. This allocation gives the proof's mathematical structure room without reproducing the textbook's table of contents.
 
-**Source key:** W1, W2 and W4 are Chapters 1, 2 and 4 of Watrous's *The Theory of Quantum Information* (2018); [exact sections, links and notation bridge](ANCHOR_BRIDGE.md). The canonical project sources are the [model](../science/model.md), [optimal-ensemble proof](../science/optimal-ensemble.md), [extensions](../science/heterogeneous-paths.md), [related work](../science/related-work.md), and [reproduction notes](../verification/README.md). Each milestone is a common understanding target, not a personal assessment.
+**Source key:** W1, W2, W3 and W4 are Chapters 1, 2, 3 and 4 of Watrous's *The Theory of Quantum Information* (2018); [exact sections, links and notation bridge](ANCHOR_BRIDGE.md). The canonical project sources are the [model](../science/model.md), [optimal-ensemble proof](../science/optimal-ensemble.md), [extensions](../science/heterogeneous-paths.md), [related work](../science/related-work.md), and [reproduction notes](../verification/README.md). Each milestone is a common understanding target, not a personal assessment.
 
 ## Phase I — Background and preliminaries
 
@@ -145,8 +145,8 @@ The first 12 milestones build the physical setting and optimization framework: w
 - **Central question:** Which polynomial can certify unavoidable correction cost?
 - **Understanding target:** Explain why a polynomial through degree k that is bounded by one in absolute value on the correction-weight grid gives a lower bound via the target functional.
 - **Dependencies and story role:** M11, M19; introduces the dual in the reduced space.
-- **Conceptual connection:** The earlier reduction extends the bound to the original physical optimization.
-- **Sources:** W1 Section 1.2.3; [optimal-ensemble proof](../science/finite-optimum.md#3-exact-finite-size-solution-by-alternation).
+- **Conceptual connection:** The earlier reduction extends the bound to the original physical optimization; the sister problem illustrates why the same moment witness mechanism needs a global bound when the admissible domain is continuous.
+- **Sources:** W1 Section 1.2.3; [optimal-ensemble proof](../science/finite-optimum.md#3-exact-finite-size-solution-by-alternation); optional [continuous-domain comparison](../science/fixed-sector-phase-bridge.md#2-from-a-finite-grid-to-two-continuous-moments).
 
 ### M21. Discrete minimax polynomials and alternating extrema
 - **Central question:** Where should one look for a sharp bounded polynomial witness?
@@ -213,7 +213,7 @@ The first 12 milestones build the physical setting and optimization framework: w
 
 ### M30. Synthesize the contribution and its scope
 - **Central question:** What is proved, what is implementable, and what remains a different or open problem?
-- **Understanding target:** Connect task, symmetry, polynomial reduction, alternation certificate, signed sampling overhead and fixed-weight limit. Distinguish the theorem from measurement-specific estimation, noisy correction hardware, correlated noise, and heterogeneous or strict-path refinements.
+- **Understanding target:** Connect task, symmetry, polynomial reduction, alternation certificate, signed sampling overhead and fixed-weight limit. Distinguish the theorem from measurement-specific estimation, noisy correction hardware, correlated noise, and heterogeneous or strict-path refinements. Compare its discrete dual against the sister affine witness on the continuous phase domain; explain the different restoration promises, why the contact signs certify the optimum in each problem, and why a three-way correction-class separation in a fixed sector does not modify the low-Pauli-weight theorem.
 - **Dependencies and story role:** M12–M29; integrates the entire narrative.
-- **Conceptual connection:** The contribution is optimal common signed correction for a protected observable subspace, not universal recovery or universal sampling superiority.
-- **Sources:** [Scientific account](../science/README.md); [model](../science/model.md); [optimal-ensemble proof](../science/optimal-ensemble.md); [extensions](../science/heterogeneous-paths.md); [related work](../science/related-work.md).
+- **Conceptual connection:** The contribution is optimal common signed correction for a protected observable subspace, not universal recovery or universal sampling superiority; the signed-moment mechanism also applies to the separate fixed-excitation result without identifying the two spaces.
+- **Sources:** [Scientific account](../science/README.md); [model](../science/model.md); [optimal-ensemble proof](../science/optimal-ensemble.md); [extensions](../science/heterogeneous-paths.md); [related work](../science/related-work.md); [sister bridge](../science/fixed-sector-phase-bridge.md); optional W3 Section 3.3 and W4 Section 4.1.3.

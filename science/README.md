@@ -13,7 +13,8 @@ The question is the exact price of an observable-independent signed correction w
    - [Dimension-independent bound and sharp limit](sharp-limit.md). Establish the Chebyshev bound and the fixed-degree asymptotic result.
    - [Edge cases, exact examples and scope](exact-examples.md). Check full inverse PEC, degree two and numerical examples, and delimit the theorem.
 3. **[Unequal noise strengths and bounded-degree spacetime paths](heterogeneous-paths.md).** A thinning construction handles unequal retention rates. The path-moment identity yields common history correction for circuits in which each relevant backward Pauli path encounters a bounded number of active noise positions.
-4. **[Relation to prior work](related-work.md).** Distinguish the restricted inverse completion from full-channel PEC, light-cone-specific mitigation, classical noise inversion, noise learning, and polynomial extrapolation.
+4. **[Sister bridge: exact continuous-phase correction](fixed-sector-phase-bridge.md).** Transfer the common signed-moment and contact-witness method to five-site two-excitation dephasing, and compare arbitrary sector CPTP, local complex-phase and real-mask costs. The original depolarization result is not altered.
+5. **[Relation to prior work](related-work.md).** Distinguish the restricted inverse completion from full-channel PEC, light-cone-specific mitigation, classical noise inversion, noise learning, and polynomial extrapolation.
 
 The [verification suite](../verification/README.md) checks finite rational instances, independently compares signed Pauli coefficient optima, and validates the physical and spacetime constructions. It is complementary to, not a replacement for, the exact proof.
 
