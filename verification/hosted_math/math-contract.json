@@ -154,7 +154,7 @@
     {
       "path": "science/finite-optimum.md",
       "index": 19,
-      "source_sha256": "4d8af0852729af0e019ef04ed8fd25c042c4054d6611640aec37e3dd83a52d16",
+      "source_sha256": "d74ed86d8c42c883d0e823d14baeaccf58ab0e5c7df3df9774fee520c5acf845",
       "required_text": [
         "0≤d0<d1<⋯<dk≤m",
         "Cm,k(di)=(−1)i"

@@ -138,7 +138,7 @@ and let $T_k$ denote the ordinary Chebyshev polynomial, defined by $T_k(\cos t)=
 
 The finite-register optimum is characterized by a discrete minimax polynomial, rather than only by this asymptotic bound. At full weight $k=m$, the optimum is $\Gamma_{m,m}=r^m$, the cost of the unrestricted inverse. The fixed-weight result replaces an exponential dependence on the whole register by a bound depending on the allowed observable weight. It still grows with $k$ and becomes costly for strong noise. When $\alpha=1$, the identity correction has unit cost for every $k$.
 
-The minimizing ensemble can be realized with at most $k+1$ fixed-cardinality Pauli-mask classes. To perform a shot, first sample a class with the prescribed absolute signed weight. Then choose a uniformly random subset of its prescribed cardinality and apply an independently uniform element of $\{X,Y,Z\}$ on each selected qubit, acting as identity on the others. The construction uses shared classical mask correlations to reduce the signed norm in the restricted-weight regime; quantum entangling correction gates are not needed.
+The minimizing ensemble can be realized with at most $k+1$ fixed-cardinality Pauli-mask classes. To perform a shot, first sample a class with the prescribed absolute signed weight. Then choose a uniformly random subset of its prescribed cardinality and apply an independently uniform element of $`\{X,Y,Z\}`$ on each selected qubit, acting as identity on the others. The construction uses shared classical mask correlations to reduce the signed norm in the restricted-weight regime; quantum entangling correction gates are not needed.
 
 Operational charges are as follows.
 
