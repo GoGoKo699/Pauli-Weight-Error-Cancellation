@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
-      CAPTURE_REVISION: '1f3e96af52d7a4e2db32cc0e007f13f781e2e373'
-      CAPTURE_MODE: 'probe'
+      CAPTURE_REVISION: 'fde4d85c2d1f1fa53db739227a8106cf3f682af0'
+      CAPTURE_MODE: 'full'
       REPRESENTATIVE_PAGE: 'science/optimal-ensemble.md'
     steps:
       - name: Check out the validation branch and exact source history
@@ -36,6 +36,7 @@ jobs:
       - name: Scan exact source mathematics
         run: |
           test "$(git rev-parse "$CAPTURE_REVISION^{commit}")" = "$CAPTURE_REVISION"
+          git merge-base --is-ancestor "$CAPTURE_REVISION" HEAD
           node verification/hosted_math/capture_hosted_math.cjs \
             --root "$GITHUB_WORKSPACE" --repository "$GITHUB_REPOSITORY" \
             --revision "$CAPTURE_REVISION" --source-only \
