@@ -12,7 +12,7 @@ The setting is a single calibrated noise layer followed by one **shared**, exact
   r=\frac{3/\alpha-1}{2}.
   ```
 
-These results give the baseline used here. At full Pauli weight $k=m$, the required inverse on the entire operator space is fixed, and its minimum signed norm is $r^m$. Our finite theorem reproduces that value. The new optimization is over **completions** of the inverse restricted to the weight-at-most-$k$ subspace: the correction's action on higher-weight observables is deliberately unconstrained. It is not the exact tensor-product inverse, so the fixed-$k$ Chebyshev bound does not contradict the additivity result for a fixed full map.
+These results give the baseline used here. At full Pauli weight $k=m$, the required inverse on the entire operator space is fixed, and its minimum signed norm is $r^m$. Our finite theorem reproduces that value. The new optimization is over **completions** of the inverse restricted to the subspace of weight at most $k$: the correction's action on higher-weight observables is deliberately unconstrained. It is not the exact tensor-product inverse, so the Chebyshev bound for fixed $k$ does not contradict the additivity result for a fixed full map.
 
 ## Observable-dependent mitigation and classical processing
 

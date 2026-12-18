@@ -30,7 +30,7 @@ Because $r>1$ exceeds all the interpolation nodes, $h_i(r)$ has sign $(-1)^i$ wh
 
 The normalization can be smaller on a finite mask-weight grid, as the exact discrete theorem shows.
 
-**Sharp large-$m$ limit.** Fix $k$ and $0\lt \alpha\lt 1$. Then
+**Sharp limit as** $m$ **grows.** Fix $k$ and $0\lt \alpha\lt 1$. Then
 
 ```math
 \lim_{m\to\infty}\Gamma_{m,k}(\alpha)=T_k(r).

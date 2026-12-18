@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
-      CAPTURE_REVISION: 'fde4d85c2d1f1fa53db739227a8106cf3f682af0'
+      CAPTURE_REVISION: '67b21bf38fce5f1d606bddfbf02b2fee499bfd57'
       CAPTURE_MODE: 'full'
       REPRESENTATIVE_PAGE: 'science/optimal-ensemble.md'
     steps:
@@ -56,7 +56,7 @@ jobs:
             exit $?
           fi
           test "$CAPTURE_MODE" = full
-          capture=(node verification/hosted_math/capture_hosted_math.cjs "${common[@]}")
+          capture=(node verification/hosted_math/capture_hosted_math.cjs "${common[@]}" --contract verification/hosted_math/math-contract.json)
           if "${capture[@]}" --output "$RUNNER_TEMP/hosted-math"; then
             exit 0
           fi

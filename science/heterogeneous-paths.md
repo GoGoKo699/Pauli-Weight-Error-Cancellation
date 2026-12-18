@@ -61,7 +61,7 @@ The sign assigned to the run remains the sign of the original weight class. A st
 G_{\rm hom}(m,k;R)\leq T_k(R),
 ```
 
-where $T_k$ is the ordinary Chebyshev polynomial. The second inequality also follows directly by interpolating the degree-$k$ conditional moments of independent Bernoulli correction masks at Chebyshev extrema in the physical interval, then evaluating at the formal negative Bernoulli probability $(1-R)/2$.
+where $T_k$ is the ordinary Chebyshev polynomial. The second inequality also follows directly by interpolating the conditional moments of degree $k$ of independent Bernoulli correction masks at Chebyshev extrema in the physical interval, then evaluating at the formal negative Bernoulli probability $(1-R)/2$.
 
 This construction requires $m$ local random choices, one signed weight-class choice, and only sampled local Pauli corrections. It requires no physical realization of a negative probability.
 
@@ -74,7 +74,7 @@ G(\mathbf r;k)\geq
 \max_{|S|\leq k}\prod_{i\in S}r_i.
 ```
 
-There is an additional comparison when many positions are appreciably noisy. If a subset of $h$ positions has $r_i\geq r_0\geq1$, marginalizing to that subset and thinning each binary coordinate produces a homogeneous degree-$\min(k,h)$ law with parameter $r_0$, without increasing its signed norm. Therefore
+There is an additional comparison when many positions are appreciably noisy. If a subset of $h$ positions has $r_i\geq r_0\geq1$, marginalizing to that subset and thinning each binary coordinate produces a homogeneous law of degree $\min(k,h)$ with parameter $r_0$, without increasing its signed norm. Therefore
 
 ```math
 G(\mathbf r;k)\geq

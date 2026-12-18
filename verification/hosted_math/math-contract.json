@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "expressions": [
+    {
+      "path": "README.md",
+      "index": 7,
+      "source_sha256": "c945c070b4a2867810f5938ca8d5a8b998ec9993861c2d4e01e42b6b52f58a72",
+      "required_text": [
+        "r=3/α−12"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 9,
+      "source_sha256": "fa723aea2cb34f13f75efda7b429799200d7ee9766ffe4f05e70034a30729aab",
+      "required_text": [
+        "rk≤Γm,k(α)≤min{Tk(r),rm}"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 12,
+      "source_sha256": "c452be464495848f15c620e48b46d2f5702e73cca4d9f508bfc8a4aa0c027357",
+      "required_text": [
+        "limm→∞Γm,k(α)=Tk(r)"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 13,
+      "source_sha256": "3812cb3c0518bb1566727f7ec6775452e66bf76bb71218bececd654ab061b49a",
+      "required_text": [
+        "Γm,m(α)=rm"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 14,
+      "source_sha256": "98a3cbad9864519a5547a2e7d1ca1b1fca9a31fcf84d02c28ec92af6d5c9a7b3",
+      "required_text": [
+        "Γm,k(α)=Lm,r(Cm,k)"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 28,
+      "source_sha256": "8749f7f65198220707005e87ae46cb35e966d55d8fb3c704b9d455e8b876fac7",
+      "expected_text": "α=3/4"
+    },
+    {
+      "path": "README.md",
+      "index": 29,
+      "source_sha256": "c9583263e3425704275e34aeb7bf90b7234550f7e651bde61cee28783f331682",
+      "expected_text": "r=3/2"
+    },
+    {
+      "path": "README.md",
+      "index": 30,
+      "source_sha256": "d16eb1225f21ff5080315d327af385da945d649fba0be2f30d7caea4717fce6d",
+      "expected_text": "55/32"
+    },
+    {
+      "path": "README.md",
+      "index": 31,
+      "source_sha256": "19929bf888263ab1300483b157f1e4f7b30fc5e0770f432bbdfcfebe24ddf06e",
+      "expected_text": "55/92"
+    },
+    {
+      "path": "README.md",
+      "index": 32,
+      "source_sha256": "b7975cf5e0d1f9843acfdf44d5af886781ab3bbbff200c0b4ee6528e0813e73b",
+      "expected_text": "−15/16"
+    },
+    {
+      "path": "README.md",
+      "index": 33,
+      "source_sha256": "7aa45f807d7ad11bba5fadfcb750398f9fde44b9189833573611b2f051c5944a",
+      "expected_text": "30/92"
+    },
+    {
+      "path": "README.md",
+      "index": 34,
+      "source_sha256": "64b5838a9d3c945ff2b05ad5c7ac31415762da5c5fba2aac9004c98be28e7928",
+      "expected_text": "7/32"
+    },
+    {
+      "path": "README.md",
+      "index": 35,
+      "source_sha256": "38bae5cd6e8d2c33de9947ad45b947530b6f43456e53f0e7d66150cddbbf258c",
+      "expected_text": "7/92"
+    },
+    {
+      "path": "README.md",
+      "index": 36,
+      "source_sha256": "98cef89c977b4802172e2f32cc8c55ef80561b34fd2c48d25fccb18fb42453a7",
+      "expected_text": "23/8"
+    },
+    {
+      "path": "README.md",
+      "index": 37,
+      "source_sha256": "ef3e6ff1612596dc6cbf0f88ab149268813d69c28a2815c2735a84422fe6b0c2",
+      "expected_text": "+23/8"
+    },
+    {
+      "path": "README.md",
+      "index": 38,
+      "source_sha256": "a35b099ad7ee84268ebe78f7277ea43b013a63b62127c6a492d31cea457e513c",
+      "expected_text": "−23/8"
+    },
+    {
+      "path": "README.md",
+      "index": 39,
+      "source_sha256": "c216a336abc09a52618cddf51440b4848f08694185a94855f5b367f72f493dfc",
+      "expected_text": "81/16"
+    },
+    {
+      "path": "science/exact-examples.md",
+      "index": 14,
+      "source_sha256": "a3354276d22dfddccd6a38d9a47dc7b9da2f08972b27697f3fdfd22b5947ac5c",
+      "required_text": [
+        "Γm,m(α)=(1−2p)m=rm"
+      ]
+    },
+    {
+      "path": "science/exact-examples.md",
+      "index": 20,
+      "source_sha256": "461af5794e6fc3dd23ace319a873f7d277e9bb86275d38c02ab8bbe04107a98f",
+      "required_text": [
+        "Γm,2(α)=",
+        "1+2(m−1)m(r2−1)",
+        "meven",
+        "1+2mm+1(r2−1)",
+        "modd",
+        "m≥2"
+      ]
+    },
+    {
+      "path": "science/finite-optimum.md",
+      "index": 3,
+      "source_sha256": "8fd868266ceae91943d05da0e4ffff92a001343106e82bf2e9cdb6b04fee3bdf",
+      "required_text": [
+        "p=1−r2",
+        "Lm,r(f)=∑w=0m(mw)pw(1−p)m−wf(w)"
+      ]
+    },
+    {
+      "path": "science/finite-optimum.md",
+      "index": 6,
+      "source_sha256": "2f7b7ebe7f0bcab04ddd9742920f5ccd9eec259543346b2fb3fdf108f22e3268",
+      "required_text": [
+        "Lm,r(Hj)=rj"
+      ]
+    },
+    {
+      "path": "science/finite-optimum.md",
+      "index": 19,
+      "source_sha256": "4d8af0852729af0e019ef04ed8fd25c042c4054d6611640aec37e3dd83a52d16",
+      "required_text": [
+        "0≤d0<d1<⋯<dk≤m",
+        "Cm,k(di)=(−1)i"
+      ]
+    },
+    {
+      "path": "science/finite-optimum.md",
+      "index": 26,
+      "source_sha256": "36d4cda276e288b392cf29153838ee9e388207089fbade9411d05a0118788225",
+      "required_text": [
+        "Γm,k(α)=Lm,r(Cm,k)"
+      ]
+    },
+    {
+      "path": "science/finite-optimum.md",
+      "index": 35,
+      "source_sha256": "ff9abe1ced5831d3d4ab3f9b5f88b556b9ac656e6ff98540b9801294c9ace129",
+      "required_text": [
+        "Lm,r(f)=∑w=0mqwf(w)≤∑w=0m|qw|"
+      ]
+    },
+    {
+      "path": "science/finite-optimum.md",
+      "index": 37,
+      "source_sha256": "51119a2db7598dd14f39f347eccf61d4e19186d3c7bfa4aeeb34128d93a8ab1a",
+      "required_text": [
+        "li(w)=∏h≠iw−dh",
+        "di−dh",
+        "qdi=Lm,r(li)"
+      ]
+    },
+    {
+      "path": "science/finite-optimum.md",
+      "index": 67,
+      "source_sha256": "ed66c1b3c20505211837df198c90d5482122679f452bbd2ed1be70879324cfed",
+      "required_text": [
+        "∑i=0k|qdi|=∑i=0kqdiCm,k(di)=Lm,r(Cm,k)"
+      ]
+    },
+    {
+      "path": "science/heterogeneous-paths.md",
+      "index": 11,
+      "source_sha256": "e7f2cbb1fcd2addedbedcb1d8247236f7198a9490f7f342fae2b355d77cefe1c",
+      "required_text": [
+        "Eq[∏i∈Sbi]=∏i∈Sri",
+        "|S|≤k"
+      ]
+    },
+    {
+      "path": "science/heterogeneous-paths.md",
+      "index": 22,
+      "source_sha256": "571caacdc5c4492ebad8cfddb2a8b9923dbdf6667449528d26b195818f03e613",
+      "required_text": [
+        "si=ri−1R−1"
+      ]
+    },
+    {
+      "path": "science/heterogeneous-paths.md",
+      "index": 28,
+      "source_sha256": "2c68447292a5fb715b21a3ceb965f4557e650de0806b63090593fcbb12fefd69",
+      "required_text": [
+        "Ghom(m,k;R)≤Tk(R)"
+      ]
+    },
+    {
+      "path": "science/heterogeneous-paths.md",
+      "index": 35,
+      "source_sha256": "acae901a9a15025ce377887c25e27aca056d9ebaa86c436765e46f2591b7e84e",
+      "required_text": [
+        "G(r;k)≥max|S|≤k∏i∈Sri"
+      ]
+    },
+    {
+      "path": "science/model.md",
+      "index": 26,
+      "source_sha256": "9f853782842ad15b76a76cb305220453bb7c7a3c46845e32ad2facc27d0754d5",
+      "required_text": [
+        "N†C†(A)=A",
+        "A∈Vk"
+      ]
+    },
+    {
+      "path": "science/model.md",
+      "index": 39,
+      "source_sha256": "1920f09ecb365f09fa9c329a8ab4d641dfdd00eca49633ac34dcb54513cba61e",
+      "required_text": [
+        "Aθ",
+        "c2Za+s2Zb+cs(YaXb−XaYb)"
+      ]
+    },
+    {
+      "path": "science/model.md",
+      "index": 49,
+      "source_sha256": "87f98c70ea1937728c31f9990eed657204f5297e89043a6ec248f04b24be2f36",
+      "required_text": [
+        "E[Z]=∑jcj",
+        "Tr(AΦjN(ρ))=Tr(Aρ)"
+      ]
+    },
+    {
+      "path": "science/optimal-ensemble.md",
+      "index": 9,
+      "source_sha256": "8c98ae5f75cf09079c050ab2ceb512a30d92b1e6fd29d7d40748c109344e59e5",
+      "required_text": [
+        "N†(P)=α|P|P"
+      ]
+    },
+    {
+      "path": "science/optimal-ensemble.md",
+      "index": 16,
+      "source_sha256": "d871b25d69121ba30a77ff274684d1e51ddbd20720974f594bb3bba0734453a9",
+      "required_text": [
+        "C=∑acaCa",
+        "(C∘N)†(P)=P",
+        "P∈Vk"
+      ]
+    },
+    {
+      "path": "science/optimal-ensemble.md",
+      "index": 21,
+      "source_sha256": "18a9a286357476b6893d93c8861728ec18a8f49b699e47181aff5c61df44c614",
+      "required_text": [
+        "Γm,k(α)=min",
+        "∑a|ca|",
+        "(C∘N)†",
+        "id"
+      ]
+    },
+    {
+      "path": "science/optimal-ensemble.md",
+      "index": 39,
+      "source_sha256": "b4c4c1a7e2ca1c7fd0bff5719035b25a3f40929b12d62d27b8c627e9a78fd045",
+      "required_text": [
+        "t=α−1",
+        "r=3t−12"
+      ]
+    },
+    {
+      "path": "science/optimal-ensemble.md",
+      "index": 44,
+      "source_sha256": "a70f050f98749ef13903676a9f96ecf18a2b89d23f139be767e7ac79a73679ca",
+      "required_text": [
+        "C†(P)=t|P|P",
+        "|P|≤k"
+      ]
+    },
+    {
+      "path": "science/optimal-ensemble.md",
+      "index": 61,
+      "source_sha256": "c7e7727d3a6576ccfb7db6473a608796f67d82dc5e327bcddb4dd94e54d77d0a",
+      "required_text": [
+        "Eq[∏i∈Sbi]=r|S|",
+        "|S|≤k"
+      ]
+    },
+    {
+      "path": "science/optimal-ensemble.md",
+      "index": 68,
+      "source_sha256": "b372420b2ee4638f2b00a9888faff67d2f1615dddf7ee9e26b844dfa2446fc42",
+      "required_text": [
+        "Hj(w)=1(mj)",
+        "∑u=0j",
+        "(−1)u",
+        "(wu)(m−wj−u)"
+      ]
+    },
+    {
+      "path": "science/optimal-ensemble.md",
+      "index": 77,
+      "source_sha256": "b202ba05ee8fa32b8d30fe2a93a3400877268e5806cbb8ea6caea754326352b5",
+      "required_text": [
+        "Γm,k(α)=min",
+        "∑w=0m|qw|",
+        "∑w=0mqwHj(w)=rj",
+        "0≤j≤k"
+      ]
+    },
+    {
+      "path": "science/sharp-limit.md",
+      "index": 3,
+      "source_sha256": "154ef04db57b3b29b50f2e2f0ffd0b92e3aa88f856b2c14c1edaa3d7a02e1403",
+      "required_text": [
+        "rk≤Γm,k(α)≤min{Tk(r),rm}"
+      ]
+    },
+    {
+      "path": "science/sharp-limit.md",
+      "index": 25,
+      "source_sha256": "cf9e978e993ca31e2143108e29ba222a2f5158e430793cdbd43e9e4fa87cb04a",
+      "required_text": [
+        "∑i=0k|hi(r)|=∑i=0khi(r)Tk(xi)=Tk(r)"
+      ]
+    },
+    {
+      "path": "science/sharp-limit.md",
+      "index": 29,
+      "source_sha256": "3ee536e8635c49c4b1d4e4b1a307526c696e846eb4bbe3e69a2a784968eaa80c",
+      "required_text": [
+        "limm→∞Γm,k(α)=Tk(r)"
+      ]
+    },
+    {
+      "path": "science/sharp-limit.md",
+      "index": 30,
+      "source_sha256": "ec9bf12a3343c39f13828ca86849425c1deb5a677522ccf58a53f5cc64e6932d",
+      "required_text": [
+        "fm(w)=Tk(1−2w/m)"
+      ]
+    },
+    {
+      "path": "science/sharp-limit.md",
+      "index": 39,
+      "source_sha256": "1ef61ea545e8603887ca4c121b0d034994a5f13bba378d0c21b9d1ad06c74e4f",
+      "required_text": [
+        "|Lm,r(xj)−rj|≤(rj−1)j(j−1)2m"
+      ]
+    }
+  ]
+}
