@@ -1,0 +1,33 @@
+# Pauli-Weight Error Cancellation
+
+> Exact optimal signed CPTP correction norm for a known independent depolarizing layer when one common ensemble must restore all bounded observables through a prescribed Pauli weight.
+
+The authoritative mathematical account uses m for register size, k for maximum observable weight, alpha for single-qubit retention, and r = (3/alpha - 1)/2. The virtual correction is a signed sum of physical CPTP branches. The downstream observable is not supplied to the correction provider. All retained constraints must be exact, and one scalar weight per shot is shared independently of the measurement setting.
+
+## Main routes
+
+- [Overview](README.md): central question, finite optimum, Chebyshev bound and limit, sampler, worked example, limitations.
+- [Science map](science/README.md): recommended narrative and proof reading sequence.
+- [Model and operational meaning](science/model.md): noise cut and readout promise; signed channel and postprocessing; mixed-weight partial-SWAP example; variance and cost interpretation.
+- [Optimal common ensemble: model and symmetry reduction](science/optimal-ensemble.md): arbitrary-CPTP twirling and Krawtchouk weight moments.
+- [Exact finite optimum](science/finite-optimum.md): signed binomial functional; finite minimax polynomial; dual bound and exact attaining interpolation; explicit construction.
+- [Dimension-independent bound and sharp limit](science/sharp-limit.md): Chebyshev interpolation and the fixed-degree asymptotic limit.
+- [Edge cases, examples and scope](science/exact-examples.md): full inverse, degree-two formulas, exact numerical examples and limitations.
+- [Unequal rates and spacetime paths](science/heterogeneous-paths.md): thinning construction and bounds; precise path-degree promise and examples across multiple noise occurrences.
+- [Related work](science/related-work.md): basis for signed PEC; difference from target-specific inversion, ZNE, noise learning and full-channel optimality.
+- [References and bibliography](references/README.md): primary source routes and BibTeX.
+- [Learning route](learning/README.md): foundation-first study map.
+- [Educational anchor and bridge](learning/ANCHOR_BRIDGE.md): reader-relevant sections of Watrous, The Theory of Quantum Information (2018), and notation/proof transition to the project.
+- [Thirty milestones](learning/MILESTONES.md): understanding targets, dependencies, connections and references.
+- [Finite reproduction](verification/README.md): commands, independent checks and their limitations.
+
+## Essential scientific distinctions
+
+- The finite homogeneous optimum is Gamma_{m,k}(alpha) = L_{m,r}(C_{m,k}), with C a normalized oriented discrete minimax polynomial of degree k on the integer mask-weight grid and L the signed binomial functional.
+- For fixed k and alpha, Gamma tends to T_k(r) as m grows. Full weight k=m instead has Gamma=r^m. The bound is not uniform for arbitrarily growing k.
+- The theorem optimizes over arbitrary CPTP correction branches; the attained ensemble requires only classically correlated local Pauli masks. Its normalization is not an unrestricted query-complexity lower bound.
+- The sampler reconstructs a virtual expectation in the promised span, not a noiseless physical state, and direct rescaling of a known individual Pauli can be cheaper.
+- The heterogeneous and circuit-path extensions are separately scoped; they do not establish general heterogeneous or multi-time optimality.
+- The relevant Pauli weight or path degree is evaluated at the noise cut(s), not simply at the final readout. No experimental performance or quantum speedup is claimed.
+
+For theorem queries, start with science/optimal-ensemble.md and the exact statements and proof in science/finite-optimum.md; use science/sharp-limit.md and science/exact-examples.md for asymptotics and examples. For experimental or operational interpretation, start with science/model.md. For background and a progressive learning sequence, use learning/README.md. For reproducing finite checks, follow verification/README.md.
