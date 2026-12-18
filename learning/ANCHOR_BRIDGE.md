@@ -22,7 +22,7 @@ The anchor is a route into the work, not a compulsory reading of the entire book
 - A density operator becomes $\rho$, the arbitrary state of the $m$ affected qubits; it can be entangled.
 - A quantum channel becomes $D_\alpha$ (the known local noise) or $\Phi_j$ (a physical correction). Its adjoint moves its action onto a readout observable.
 - Watrous's completely depolarizing replacement $\Omega$ makes the qubit channel $D_\alpha=\alpha\mathrm{id}+(1-\alpha)\Omega$. Here $\alpha$ is the **surviving** traceless-Pauli factor, not an error probability.
-- The tensor-product Pauli basis consists of strings in $\{I,X,Y,Z\}^{\otimes m}$. Their Pauli weight counts nonidentity factors.
+- The tensor-product Pauli basis consists of strings in $`\{I,X,Y,Z\}^{\otimes m}`$. Their Pauli weight counts nonidentity factors.
 - The common correction is a signed linear combination $\sum_j c_j\Phi_j$, not necessarily a physical channel. Its norm is $\Gamma=\sum_j |c_j|$.
 - Independent local depolarization multiplies a Pauli observable of weight $j$ by $\alpha^j$. A feasible correction must supply the reciprocal factor for every weight through $k$.
 

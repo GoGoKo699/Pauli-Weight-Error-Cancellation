@@ -27,7 +27,7 @@ L_{m,r}(H_j)=r^j.
 
 The first identity follows from the binomial theorem after pulling out $j$ factors; the second follows from the falling-factorial expression for $H_j$. Because $H_0,\ldots,H_k$ form a basis for polynomials of degree at most $k$, a feasible signed mass vector $q$ represents $L_{m,r}$ on this entire polynomial space.
 
-Let $C_{m,k}$ denote a monic minimax polynomial of degree $k$ on the grid $\{0,1,\ldots,m\}$ after scaling to have grid supremum norm one and choosing its sign so that its first alternating extremum is positive. Equivalently, choose a real polynomial of degree $k$ with maximum absolute value at most one on that grid that maximizes the magnitude of its leading coefficient, with the stated orientation. This is a discrete **minimax** polynomial, not the discrete orthogonal polynomial sometimes also called a Chebyshev polynomial.
+Let $C_{m,k}$ denote a monic minimax polynomial of degree $k$ on the grid $`\{0,1,\ldots,m\}`$ after scaling to have grid supremum norm one and choosing its sign so that its first alternating extremum is positive. Equivalently, choose a real polynomial of degree $k$ with maximum absolute value at most one on that grid that maximizes the magnitude of its leading coefficient, with the stated orientation. This is a discrete **minimax** polynomial, not the discrete orthogonal polynomial sometimes also called a Chebyshev polynomial.
 
 For $k\ge 1$, it admits $k+1$ alternating extremal grid nodes
 
