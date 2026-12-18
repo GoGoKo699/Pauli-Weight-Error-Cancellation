@@ -36,7 +36,7 @@ At full weight, $\Gamma_{m,m}(\alpha)=r^m$. At finite size and restricted weight
 \Gamma_{m,k}(\alpha)=L_{m,r}(C_{m,k}),
 ```
 
-where $C_{m,k}$ is the oriented, normalized degree-$k$ minimax polynomial on the integer grid $0,\ldots,m$, and $L_{m,r}$ is the signed binomial moment functional defined in the [proof](science/finite-optimum.md#3-exact-finite-size-solution-by-alternation). An alternating-extrema certificate proves that no CPTP correction ensemble can achieve a smaller normalization under this contract.
+where $C_{m,k}$ is the oriented, normalized minimax polynomial of degree $k$ on the integer grid $0,\ldots,m$, and $L_{m,r}$ is the signed binomial moment functional defined in the [proof](science/finite-optimum.md#3-exact-finite-size-solution-by-alternation). An alternating-extrema certificate proves that no CPTP correction ensemble can achieve a smaller normalization under this contract.
 
 ## Constructive task
 
