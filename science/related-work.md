@@ -8,9 +8,9 @@ The setting is a single calibrated noise layer followed by one **shared**, exact
 - J. Jiang, K. Wang, and X. Wang, [Physical Implementability of Linear Maps and Its Application in Error Mitigation](https://doi.org/10.22331/q-2021-12-07-600), *Quantum* **5**, 600 (2021); [arXiv:2012.10959v2](https://arxiv.org/abs/2012.10959v2). They minimize the signed CPTP decomposition cost of a specified linear map, study it via semidefinite programming, and prove tensor-product additivity of its logarithmic measure. In the case of full inverse maps for parallel noise, collective correction cannot improve the product cost.
 - R. Takagi, [Optimal resource cost for error mitigation](https://doi.org/10.1103/PhysRevResearch.3.033178), *Physical Review Research* **3**, 033178 (2021); [arXiv:2006.12509v3](https://arxiv.org/abs/2006.12509v3). Theorem 2 gives the exact optimal resource cost of depolarizing-noise cancellation. Specializing Eq. (9) to dimension two and retention parameter $\alpha=1-\epsilon$ gives precisely
 
-  ```math
-  r=\frac{3/\alpha-1}{2}.
-  ```
+```math
+r=\frac{3/\alpha-1}{2}.
+```
 
 These results give the baseline used here. At full Pauli weight $k=m$, the required inverse on the entire operator space is fixed, and its minimum signed norm is $r^m$. Our finite theorem reproduces that value. The new optimization is over **completions** of the inverse restricted to the subspace of weight at most $k$: the correction's action on higher-weight observables is deliberately unconstrained. It is not the exact tensor-product inverse, so the Chebyshev bound for fixed $k$ does not contradict the additivity result for a fixed full map.
 

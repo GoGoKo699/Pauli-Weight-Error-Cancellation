@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
-      CAPTURE_REVISION: '67b21bf38fce5f1d606bddfbf02b2fee499bfd57'
+      CAPTURE_REVISION: 'f6192bde698ca671643c970e65ac76e761bbb9b0'
       CAPTURE_MODE: 'full'
       REPRESENTATIVE_PAGE: 'science/optimal-ensemble.md'
     steps:
