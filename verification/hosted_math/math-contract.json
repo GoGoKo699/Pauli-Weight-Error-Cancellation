@@ -371,6 +371,16 @@
       "required_text": [
         "|Lm,r(xj)−rj|≤(rj−1)j(j−1)2m"
       ]
+    },
+    {
+      "path": "science/heterogeneous-paths.md",
+      "index": 41,
+      "source_sha256": "bca95ccb5e54fd9aebd2df9ef77776b9e8be55e49201d45ee3445b98a696b9dd",
+      "required_text": [
+        "G(r;k)≤G",
+        "hom",
+        "(m,k;R)"
+      ]
     }
   ]
 }
