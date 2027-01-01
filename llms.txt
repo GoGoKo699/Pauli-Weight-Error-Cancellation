@@ -33,3 +33,6 @@ The authoritative mathematical account uses m for register size, k for maximum o
 - The relevant Pauli weight or path degree is evaluated at the noise cut(s), not simply at the final readout. No experimental performance or quantum speedup is claimed.
 
 For theorem queries, start with science/optimal-ensemble.md and the exact statements and proof in science/finite-optimum.md; use science/sharp-limit.md and science/exact-examples.md for asymptotics and examples. For experimental or operational interpretation, start with science/model.md. For background and a progressive learning sequence, use learning/README.md. For reproducing finite checks, follow verification/README.md.
+
+For one-site observables and selected pairs, a maximum-cut bound gives the exact cancellation norm on every edge-transitive graph and characterizes when the bipartite cost is possible.
+https://github.com/GoGoKo699/Pauli-Weight-Error-Cancellation/blob/main/science/graph-readout.md
