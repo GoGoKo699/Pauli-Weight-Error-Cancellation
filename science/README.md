@@ -4,6 +4,12 @@
 
 The question is the exact price of an observable-independent signed correction when full channel inversion is unnecessary. The single-layer homogeneous theorem is optimal over arbitrary CPTP correction branches; the extensions have their separately stated scope.
 
+## Which pairs must the receiver recover?
+
+For one-site observables and selected pairs, a maximum-cut bound gives the exact cancellation norm on every edge-transitive graph and characterizes when the bipartite cost is possible.
+
+[Read the argument](graph-readout.md) · [Check the example](../verification/check_graph_readout.py)
+
 ## Reading sequence
 
 1. **[Model and operational meaning](model.md).** Fix the noise cut, the complete low-Pauli-weight span, the common signed-channel contract, the randomized estimator, and the distinction from measuring a known Pauli. A partial-SWAP mixed-weight readout illustrates the interface.

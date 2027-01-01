@@ -4,6 +4,14 @@
 
 A common correction restoring every Pauli observable through weight $k$ has an exact optimum given by a finite discrete minimax polynomial. For fixed $k$, its cost remains bounded as the register grows, even though cancelling the noise as a full quantum channel requires exponentially increasing signed weights.
 
+## Which pairs must the receiver recover?
+
+For one-site observables and selected pairs, a maximum-cut bound gives the exact cancellation norm on every edge-transitive graph and characterizes when the bipartite cost is possible.
+
+[Read the argument](science/graph-readout.md) · [Check the example](verification/check_graph_readout.py)
+
+Run `python3 verification/check_graph_readout.py` from the repository root.
+
 ## Main result
 
 Consider an arbitrary $m$-qubit state followed by a known independent identical depolarizing layer, with retention $0\lt \alpha\leq1$. Each shot applies a sampled physical correction channel and attaches one real scalar weight. The ensemble must restore the ideal mean of every bounded downstream observable in the span of Pauli strings of weight at most $k$, without knowing the eventual observable.
